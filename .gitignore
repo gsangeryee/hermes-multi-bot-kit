@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+ai-topic-brief/
+x-ai-brief/demo-output/
